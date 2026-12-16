@@ -1,0 +1,1 @@
+# FakeStake bruker bare standardbiblioteket i Python, ingen eksterne pakker.
